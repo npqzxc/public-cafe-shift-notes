@@ -7,9 +7,14 @@ node_modules/
 dist/
 .vite/
 coverage/
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
 .DS_Store
 patch/*
 !patch/.gitkeep
 data/*.sqlite3
 data/*.db
 data/*.json
+!data/.gitkeep
